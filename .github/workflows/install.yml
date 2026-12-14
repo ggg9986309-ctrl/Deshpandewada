@@ -1,1 +1,26 @@
 
+name: Deshpande Wada Upload Bot
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Prepare Website
+        run: |
+          mkdir -p website
+          echo "Deshpande Wada Upload Bot Ready"
+
+      - name: Show Status
+        run: |
+          echo "Bot successfully started!"
+          echo "Repository is ready for website files."
